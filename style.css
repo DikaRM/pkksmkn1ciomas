@@ -1,0 +1,135 @@
+*{
+  overflow-x: hidden;
+}
+#home{
+  width:100%;
+  border-radius:25px;
+  background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(assets/background.jpeg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  width: 100%;
+  height: 100%;
+}.title{
+  overflow:hidden;
+  text-shadow:0 3px 5px rgba(0,0,0,0.3);
+}
+.background-3d{
+  position: absolute;
+  width:100%;
+  z-index:-1;
+  border:none;
+  pointer-events: none;
+  left: 0;
+}.hero-section{
+  height: 100vh;
+}
+.hero-overlay{
+  position: absolute;
+  width: 100%;
+  background: rgba(0,0,0,0.3);
+  z-index: 1;
+  left: 0;
+}.hero-body{
+  position: relative;
+  z-index: 5;
+  padding: 50px 20px;
+}.navbar-brand{
+  height: auto;
+  width: 60px;
+}#about{
+  overflow: hidden;
+}
+.navbar-link{
+}.subtitle{
+  display: block;
+}.button{
+  transition: transform 0.3s linear;
+}
+.button:hover{
+  transform: translateY(-20px);
+}
+.intro{
+  height:100vh;
+  width:100vw;
+  background: white;
+  position: absolute;
+  left: 0;
+  top:0;
+  z-index: 10;
+  text-align: center;
+}
+.intro img{
+  height: auto;
+  width:60%;
+  margin: 170px 20px;
+}
+.intro.out{
+  animation: outed 1s linear;
+}
+@keyframes outed{
+  0%{
+    transform: translateY(0);
+    background: white;
+  }
+  25%{
+    transform: translateY(10px);
+    background: #ffffffc9;
+  }
+  50%{
+    transform: translateY(20px);
+    background: #ffffff73;
+  }
+  75%{
+    transform: translateY(30px);
+    background: #ffffff2c;
+    opacity:0.5;
+  }
+  99%{
+    transform: translateY(40px);
+    opacity: 0.25;
+    background: #ffffff2c;
+  }
+  100%{
+    opacity:0;
+  }
+}
+.navbar-item{
+  margin-left:500px;
+}
+.navbar-item a{
+  color: black;
+  margin: 10px 5px;
+}
+.sidebar{
+  position: fixed;
+  top:0;
+  left:150%;
+  top: 50px;
+  width: auto;
+  padding: 20px;
+  min-height: 100vh;
+  z-index: 90;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: 0.5s linear;
+}.sidebar .title{
+  font-size: 20px;
+  padding-bottom: 50px;
+}.sidebar a{
+  font-size: 14px;
+  text-align: right;
+  transition: 0.5s linear;
+}.sidebar a:hover{
+  background: #17ffb9;
+  border-radius:20px 0 0 0;
+  color: white;
+}
+.sidebar .subtitle{
+  font-size: 10px;
+}.sidebar small{
+  font-size: 7px;
+}.sidebar.on{
+  left:50%;
+}
