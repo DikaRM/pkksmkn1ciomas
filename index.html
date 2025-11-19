@@ -26,7 +26,9 @@
       <a href="#PPDB">PPDB</a>
       <a href="#kontak">Kontak</a>
     </div>
-    <a href="#" role="button" class="navbar-burger" onclick="document.querySelector('.sidebar').classList.toggle('on')"><img src="assets/menu.svg" class="image"></a>
+    <a href="#" role="button" class="navbar-burger is-block-mobile is-hidden" onclick="document.querySelector('.sidebar').classList.toggle('on')">
+  <img src="assets/menu.svg" class="image">
+</a>
   </nav>
   <aside id="sidebar" class="sidebar has-text-centered is-hidden-desktop">
     <h3 class="title has-text-black has-text-weight-bold">Sidebar Menu</h3>
@@ -179,6 +181,9 @@
     AOS.init();
     const sidebar = document.querySelector(".sidebar")
     const navbarBurger = document.querySelector(".navbar-burger")
+    if(window.innerWidth >= 1024){
+      navbarBurger.style.display="none"
+    }
     document.addEventListener('click',function(e){
       if(!navbarBurger.contains(e.target) && !sidebar.contains(e.target)){
         sidebar.classList.remove('on')
